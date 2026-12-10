@@ -37,6 +37,7 @@ export function createDiff(
     disableFileHeader: true,
     disableLineNumbers: !settings.showLineNumbers,
     overflow: settings.wrapLines ? 'wrap' as const : 'scroll' as const,
+    tokenizeMaxLineLength: 0,
     unsafeCSS,
   };
 

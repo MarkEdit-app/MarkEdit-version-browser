@@ -58,6 +58,7 @@ describe('diff rendering settings', () => {
       disableFileHeader: true,
       disableLineNumbers: true,
       overflow: 'scroll',
+      tokenizeMaxLineLength: 0,
     });
 
     expect(pierre.fileRender).toHaveBeenCalledWith({
@@ -77,6 +78,7 @@ describe('diff rendering settings', () => {
       disableFileHeader: true,
       disableLineNumbers: true,
       overflow: 'scroll',
+      tokenizeMaxLineLength: 0,
       hunkSeparators: 'metadata',
       lineDiffType: 'char',
       expandUnchanged: true,

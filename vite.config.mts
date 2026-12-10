@@ -7,7 +7,7 @@ export default defineConfig(mergeConfig(defaultViteConfig(), {
   resolve: {
     alias: [
       {
-        find: /^shiki(?:\/wasm)?$/,
+        find: /^shiki(?:\/(?:wasm|langs))?$/,
         replacement: fileURLToPath(new URL('./src/shiki.ts', import.meta.url)),
       },
       {

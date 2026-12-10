@@ -35,12 +35,7 @@ const descriptors = [
   }),
 ];
 
-export const pierreThemes = {
+export const themes = {
   getTheme: (name: string) => descriptors.find((theme) => theme.name === name),
   getThemes: () => descriptors,
-};
-
-export const shikiThemes = {
-  getTheme: () => undefined,
-  getThemes: () => [],
 };
